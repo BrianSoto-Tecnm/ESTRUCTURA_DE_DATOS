@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\bin\Debug\net10.0\Tiempos de ejecucion ShellSort.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\bin\Debug\net10.0\Tiempos de ejecucion ShellSort.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\bin\Debug\net10.0\Tiempos de ejecucion ShellSort.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\bin\Debug\net10.0\Tiempos de ejecucion ShellSort.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\bin\Debug\net10.0\Tiempos de ejecucion ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\bin\Debug\net10.0\Tiempos de ejecucion ShellSort.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\refint\Tiempos de ejecucion ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos de ejecucion ShellSort.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\ref\Tiempos de ejecucion ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\5. Tiempos de ejecucion ShellSort\obj\Debug\net10.0\Tiempos .5C83C751.Up2Date

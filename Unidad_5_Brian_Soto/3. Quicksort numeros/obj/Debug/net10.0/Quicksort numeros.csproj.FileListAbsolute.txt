@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\bin\Debug\net10.0\Quicksort numeros.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\bin\Debug\net10.0\Quicksort numeros.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\bin\Debug\net10.0\Quicksort numeros.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\bin\Debug\net10.0\Quicksort numeros.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\bin\Debug\net10.0\Quicksort numeros.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\bin\Debug\net10.0\Quicksort numeros.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\refint\Quicksort numeros.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksort numeros.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\ref\Quicksort numeros.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\3. Quicksort numeros\obj\Debug\net10.0\Quicksor.C54991FA.Up2Date

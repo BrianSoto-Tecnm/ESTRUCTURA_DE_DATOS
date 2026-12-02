@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\bin\Debug\net10.0\Ventas por folio Radix.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\bin\Debug\net10.0\Ventas por folio Radix.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\bin\Debug\net10.0\Ventas por folio Radix.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\bin\Debug\net10.0\Ventas por folio Radix.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\bin\Debug\net10.0\Ventas por folio Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\bin\Debug\net10.0\Ventas por folio Radix.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\refint\Ventas por folio Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas por folio Radix.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\ref\Ventas por folio Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\8. Ventas por folio Radix\obj\Debug\net10.0\Ventas p.F59A7292.Up2Date

@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\bin\Debug\net10.0\Ranking deportivo.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\bin\Debug\net10.0\Ranking deportivo.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\bin\Debug\net10.0\Ranking deportivo.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\bin\Debug\net10.0\Ranking deportivo.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\bin\Debug\net10.0\Ranking deportivo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\bin\Debug\net10.0\Ranking deportivo.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\refint\Ranking deportivo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking deportivo.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\ref\Ranking deportivo.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\4. Ranking deportivo\obj\Debug\net10.0\Ranking .094A404F.Up2Date

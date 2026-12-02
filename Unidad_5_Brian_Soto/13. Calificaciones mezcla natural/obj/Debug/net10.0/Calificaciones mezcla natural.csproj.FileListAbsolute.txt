@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\bin\Debug\net10.0\Calificaciones mezcla natural.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\bin\Debug\net10.0\Calificaciones mezcla natural.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\bin\Debug\net10.0\Calificaciones mezcla natural.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\bin\Debug\net10.0\Calificaciones mezcla natural.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\bin\Debug\net10.0\Calificaciones mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\bin\Debug\net10.0\Calificaciones mezcla natural.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\refint\Calificaciones mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Calificaciones mezcla natural.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\ref\Calificaciones mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\13. Calificaciones mezcla natural\obj\Debug\net10.0\Califica.B8E5BA2D.Up2Date

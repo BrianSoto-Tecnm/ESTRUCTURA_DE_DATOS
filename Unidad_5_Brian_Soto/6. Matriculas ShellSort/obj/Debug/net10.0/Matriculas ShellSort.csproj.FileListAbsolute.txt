@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\bin\Debug\net10.0\Matriculas ShellSort.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\bin\Debug\net10.0\Matriculas ShellSort.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\bin\Debug\net10.0\Matriculas ShellSort.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\bin\Debug\net10.0\Matriculas ShellSort.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\bin\Debug\net10.0\Matriculas ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\bin\Debug\net10.0\Matriculas ShellSort.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\refint\Matriculas ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matriculas ShellSort.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\ref\Matriculas ShellSort.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\6. Matriculas ShellSort\obj\Debug\net10.0\Matricul.7FE81744.Up2Date

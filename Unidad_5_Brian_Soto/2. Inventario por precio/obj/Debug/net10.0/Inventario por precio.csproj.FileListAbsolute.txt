@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\bin\Debug\net10.0\Inventario por precio.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\bin\Debug\net10.0\Inventario por precio.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\bin\Debug\net10.0\Inventario por precio.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\bin\Debug\net10.0\Inventario por precio.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\bin\Debug\net10.0\Inventario por precio.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\bin\Debug\net10.0\Inventario por precio.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\refint\Inventario por precio.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventario por precio.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\ref\Inventario por precio.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\2. Inventario por precio\obj\Debug\net10.0\Inventar.4252A928.Up2Date

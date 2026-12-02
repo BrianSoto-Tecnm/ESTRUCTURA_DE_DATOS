@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\bin\Debug\net10.0\Calificaciones Burbuja.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\bin\Debug\net10.0\Calificaciones Burbuja.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\bin\Debug\net10.0\Calificaciones Burbuja.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\bin\Debug\net10.0\Calificaciones Burbuja.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\bin\Debug\net10.0\Calificaciones Burbuja.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\bin\Debug\net10.0\Calificaciones Burbuja.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\refint\Calificaciones Burbuja.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Calificaciones Burbuja.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\ref\Calificaciones Burbuja.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\1. Calificaciones Burbuja\obj\Debug\net10.0\Califica.71D7FABB.Up2Date

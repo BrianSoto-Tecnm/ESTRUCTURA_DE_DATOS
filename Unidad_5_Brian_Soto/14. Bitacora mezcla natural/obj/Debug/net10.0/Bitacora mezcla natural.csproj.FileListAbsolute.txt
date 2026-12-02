@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\bin\Debug\net10.0\Bitacora mezcla natural.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\bin\Debug\net10.0\Bitacora mezcla natural.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\bin\Debug\net10.0\Bitacora mezcla natural.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\bin\Debug\net10.0\Bitacora mezcla natural.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\bin\Debug\net10.0\Bitacora mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\bin\Debug\net10.0\Bitacora mezcla natural.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\refint\Bitacora mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora mezcla natural.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\ref\Bitacora mezcla natural.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\14. Bitacora mezcla natural\obj\Debug\net10.0\Bitacora.1F3F1A1C.Up2Date

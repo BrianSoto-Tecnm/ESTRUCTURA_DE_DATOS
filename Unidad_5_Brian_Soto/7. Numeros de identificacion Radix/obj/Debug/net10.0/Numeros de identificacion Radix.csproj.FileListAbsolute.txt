@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\bin\Debug\net10.0\Numeros de identificacion Radix.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\bin\Debug\net10.0\Numeros de identificacion Radix.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\bin\Debug\net10.0\Numeros de identificacion Radix.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\bin\Debug\net10.0\Numeros de identificacion Radix.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\bin\Debug\net10.0\Numeros de identificacion Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\bin\Debug\net10.0\Numeros de identificacion Radix.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\refint\Numeros de identificacion Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros de identificacion Radix.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\ref\Numeros de identificacion Radix.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\7. Numeros de identificacion Radix\obj\Debug\net10.0\Numeros .8775B564.Up2Date

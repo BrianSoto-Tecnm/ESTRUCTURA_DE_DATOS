@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\bin\Debug\net10.0\Alumnos mezcla directa.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\bin\Debug\net10.0\Alumnos mezcla directa.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\bin\Debug\net10.0\Alumnos mezcla directa.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\bin\Debug\net10.0\Alumnos mezcla directa.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\bin\Debug\net10.0\Alumnos mezcla directa.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\bin\Debug\net10.0\Alumnos mezcla directa.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\refint\Alumnos mezcla directa.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos mezcla directa.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\ref\Alumnos mezcla directa.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\11. Alumnos mezcla directa\obj\Debug\net10.0\Alumnos .844FA444.Up2Date

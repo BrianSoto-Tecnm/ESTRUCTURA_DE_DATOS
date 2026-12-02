@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\bin\Debug\net10.0\Intercalacion de listas.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\bin\Debug\net10.0\Intercalacion de listas.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\bin\Debug\net10.0\Intercalacion de listas.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\bin\Debug\net10.0\Intercalacion de listas.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\bin\Debug\net10.0\Intercalacion de listas.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\bin\Debug\net10.0\Intercalacion de listas.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\refint\Intercalacion de listas.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercalacion de listas.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\ref\Intercalacion de listas.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_5_Brian_Soto\9. Intercalacion de listas\obj\Debug\net10.0\Intercal.06FA60CE.Up2Date
