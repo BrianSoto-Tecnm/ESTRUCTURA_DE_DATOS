@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Examen_Proyecto_Banco")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ebd1e29e676e8fe0b400d2dd56414910dda1b816")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ba5addca0116cf14fd89dc3189f8e53d42d7800")]
 [assembly: System.Reflection.AssemblyProductAttribute("Examen_Proyecto_Banco")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Examen_Proyecto_Banco")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

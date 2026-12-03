@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Matriculas ShellSort")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df130a17b8956ded0dbdde1c3a3a56e35c26eec7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ba5addca0116cf14fd89dc3189f8e53d42d7800")]
 [assembly: System.Reflection.AssemblyProductAttribute("Matriculas ShellSort")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Matriculas ShellSort")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
