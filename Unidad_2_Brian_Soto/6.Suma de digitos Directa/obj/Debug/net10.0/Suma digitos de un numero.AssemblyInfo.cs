@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Suma digitos de un numero")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ba5addca0116cf14fd89dc3189f8e53d42d7800")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5704c0e1366a69010744a7441c91210de97d90cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Suma digitos de un numero")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Suma digitos de un numero")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

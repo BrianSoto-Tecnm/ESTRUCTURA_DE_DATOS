@@ -1,53 +1,85 @@
 class Program
 {
+    static int comparaciones = 0;
+    static int movimientos = 0;
+
+    // Fase 1: cuenta cuantos registros tienen cada digito (0 a 9) en la posicion actual.
+    static int[] ContarDigitos(int[] folios, long posicion)
+    {
+        int[] conteo = new int[10];
+        for (int i = 0; i < folios.Length; i++)
+        {
+            int digito = (int)((folios[i] / posicion) % 10);
+            conteo[digito]++;
+        }
+        return conteo;
+    }
+
+    // Fase 2: convierte los conteos en posiciones de destino sumando acumuladamente.
+    static void Acumular(int[] conteo)
+    {
+        for (int i = 1; i < 10; i++)
+            conteo[i] = conteo[i] + conteo[i - 1];
+    }
+
+    // Fase 3: distribuye cada venta en el arreglo auxiliar segun su digito.
+    // Se recorre de atras hacia adelante para conservar la estabilidad y con
+    // ella la correspondencia folio - cantidad - descripcion.
     static void DistribuirPorDigito(int[] folios, int[] cantidades, string[] descripciones, long posicion)
     {
         int n = folios.Length;
         int[] foliosAux = new int[n];
         int[] cantidadesAux = new int[n];
         string[] descripcionesAux = new string[n];
-        int[] conteo = new int[10];
+        int[] conteo = ContarDigitos(folios, posicion);
+        Acumular(conteo);
 
-        for (int i = 0; i < n; i++)
-        {
-            int digito = (int)((folios[i] / posicion) % 10);
-            conteo[digito]++;
-        }
-
-        for (int i = 1; i < 10; i++)
-            conteo[i] = conteo[i] + conteo[i - 1];
-
-        // Recorre de atras hacia adelante para conservar la estabilidad y con
-        // ella la correspondencia folio - cantidad - descripcion.
         for (int i = n - 1; i >= 0; i--)
         {
+            comparaciones++;
             int digito = (int)((folios[i] / posicion) % 10);
             int destino = conteo[digito] - 1;
             foliosAux[destino] = folios[i];
             cantidadesAux[destino] = cantidades[i];
             descripcionesAux[destino] = descripciones[i];
             conteo[digito]--;
+            movimientos++;
         }
 
+        // Fase 4: copia el arreglo auxiliar de vuelta al arreglo original.
         for (int i = 0; i < n; i++)
         {
             folios[i] = foliosAux[i];
             cantidades[i] = cantidadesAux[i];
             descripciones[i] = descripcionesAux[i];
+            movimientos++;
         }
     }
 
     static void Radix(int[] folios, int[] cantidades, string[] descripciones)
     {
+        comparaciones = 0;
+        movimientos = 0;
+
         int maximo = folios[0];
         for (int i = 1; i < folios.Length; i++)
             if (folios[i] > maximo)
                 maximo = folios[i];
 
+        // Primera pasada por las UNIDADES, luego por las DECENAS, despues por
+        // las CENTENAS, y asi sucesivamente hasta la posicion mas alta.
         for (long posicion = 1; maximo / posicion > 0; posicion = posicion * 10)
         {
             DistribuirPorDigito(folios, cantidades, descripciones, posicion);
-            Console.WriteLine("  Distribucion por la posicion " + posicion + " terminada");
+
+            if (posicion == 1)
+                Console.WriteLine("  Pasada por las UNIDADES terminada");
+            else if (posicion == 10)
+                Console.WriteLine("  Pasada por las DECENAS terminada");
+            else if (posicion == 100)
+                Console.WriteLine("  Pasada por las CENTENAS terminada");
+            else
+                Console.WriteLine("  Pasada por la posicion " + posicion + " terminada");
         }
     }
 
@@ -123,6 +155,18 @@ class Program
         Mostrar(folios, cantidades, descripciones, "VENTAS ORDENADAS POR FOLIO (ascendente)");
 
         Console.WriteLine();
-        Console.WriteLine("El folio es la clave numerica; si fuera negativa Radix no podria aplicarse.");
+        Console.WriteLine("Comparaciones realizadas: " + comparaciones);
+        Console.WriteLine("Movimientos realizados: " + movimientos);
+
+        Console.WriteLine();
+        Console.WriteLine("EXPLICACION DEL ALGORITMO");
+        Console.WriteLine("Radix Sort no compara folios completos: reparte las ventas en 10 baldes");
+        Console.WriteLine("segun el digito de la posicion que se esta procesando (unidades, decenas,");
+        Console.WriteLine("centenas, etc.). En cada pasada usa un arreglo de conteo de 10 posiciones");
+        Console.WriteLine("para saber donde va cada registro, lo coloca en un arreglo auxiliar y lo");
+        Console.WriteLine("regresa al arreglo original. Como las pasadas van de menor a mayor digito,");
+        Console.WriteLine("al terminar la ultima pasada los folios quedan ordenados y la asociacion");
+        Console.WriteLine("folio - cantidad - descripcion se conserva.");
+        Console.WriteLine("Limitacion: solo funciona con claves numericas no negativas.");
     }
 }
