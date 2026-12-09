@@ -6,15 +6,15 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v11.0": {
-      "ConsoleApp1/1.0.0": {
+      "Grafo Dijkstra/1.0.0": {
         "runtime": {
-          "ConsoleApp1.dll": {}
+          "Grafo Dijkstra.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "ConsoleApp1/1.0.0": {
+    "Grafo Dijkstra/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
