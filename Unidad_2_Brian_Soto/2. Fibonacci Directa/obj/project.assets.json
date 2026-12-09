@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Usuario\\Desktop\\TECNOLOGICO TRABAJOS\\Programas\\Unidad_2_Brian_Soto\\2. Fibonacci Directa\\Fibonacci.csproj",
-      "projectName": "Fibonacci",
-      "projectPath": "C:\\Users\\Usuario\\Desktop\\TECNOLOGICO TRABAJOS\\Programas\\Unidad_2_Brian_Soto\\2. Fibonacci Directa\\Fibonacci.csproj",
+      "projectUniqueName": "C:\\Users\\Usuario\\Desktop\\TECNOLOGICO TRABAJOS\\Programas\\Unidad_2_Brian_Soto\\2. Fibonacci Directa\\Fibonacci Directa.csproj",
+      "projectName": "Fibonacci Directa",
+      "projectPath": "C:\\Users\\Usuario\\Desktop\\TECNOLOGICO TRABAJOS\\Programas\\Unidad_2_Brian_Soto\\2. Fibonacci Directa\\Fibonacci Directa.csproj",
       "packagesPath": "C:\\Users\\Usuario\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Usuario\\Desktop\\TECNOLOGICO TRABAJOS\\Programas\\Unidad_2_Brian_Soto\\2. Fibonacci Directa\\obj\\",
       "projectStyle": "PackageReference",
