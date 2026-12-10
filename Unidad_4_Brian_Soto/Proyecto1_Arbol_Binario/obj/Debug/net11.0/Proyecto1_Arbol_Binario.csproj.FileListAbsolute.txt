@@ -1,0 +1,17 @@
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\bin\Debug\net11.0\Proyecto1_Arbol_Binario.exe
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\bin\Debug\net11.0\Proyecto1_Arbol_Binario.deps.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\bin\Debug\net11.0\Proyecto1_Arbol_Binario.runtimeconfig.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\bin\Debug\net11.0\Proyecto1_Arbol_Binario.runtimeconfig.dev.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\bin\Debug\net11.0\Proyecto1_Arbol_Binario.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\bin\Debug\net11.0\Proyecto1_Arbol_Binario.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.sourcelink.json
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\refint\Proyecto1_Arbol_Binario.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.pdb
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto1_Arbol_Binario.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\ref\Proyecto1_Arbol_Binario.dll
+C:\Users\Usuario\Desktop\TECNOLOGICO TRABAJOS\Programas\Unidad_4_Brian_Soto\Proyecto1_Arbol_Binario\obj\Debug\net11.0\Proyecto.A6F9C234.Up2Date

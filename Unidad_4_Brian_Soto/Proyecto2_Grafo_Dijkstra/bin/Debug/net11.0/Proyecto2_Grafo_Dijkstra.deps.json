@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Proyecto2_Grafo_Dijkstra/1.0.0": {
+        "runtime": {
+          "Proyecto2_Grafo_Dijkstra.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Proyecto2_Grafo_Dijkstra/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
