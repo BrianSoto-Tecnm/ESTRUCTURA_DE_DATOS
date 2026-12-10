@@ -1,4 +1,15 @@
-﻿using System;
+﻿// ==================================================================
+// PROGRAMA 1. ARBOL BINARIO DE BUSQUEDA
+// Arbol binario de busqueda con las clases Nodo y ArbolBinario.
+// Funciones con menu: insertar un dato (los menores van a la
+// izquierda y los mayores a la derecha, sin duplicados), buscar un
+// dato de forma iterativa, eliminar un dato (si el nodo tiene dos
+// hijos se sustituye por su sucesor, el nodo mas a la izquierda del
+// subarbol derecho) y mostrar los tres recorridos: PreOrden (raiz,
+// izquierdo, derecho), InOrden (izquierdo, raiz, derecho) y
+// PostOrden (izquierdo, derecho, raiz).
+// ==================================================================
+using System;
 
 class Nodo
 {

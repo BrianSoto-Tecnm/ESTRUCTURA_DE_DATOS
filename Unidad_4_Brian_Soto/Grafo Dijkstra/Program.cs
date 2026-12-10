@@ -1,4 +1,16 @@
-﻿using System;
+﻿// ==================================================================
+// PROGRAMA 2. GRAFO PONDERADO Y ALGORITMO DIJKSTRA
+// Grafo no dirigido ponderado de 5 ciudades (Durango, Gomez
+// Palacio, Lerdo, Torreon y Zacatecas) representado con una matriz
+// de adyacencia donde -1 indica que no hay arista directa.
+// Funciones con menu: mostrar la matriz de adyacencia y buscar el
+// camino mas corto entre dos ciudades. El algoritmo Dijkstra guarda
+// las distancias, las ciudades visitadas y la ciudad anterior en el
+// camino; en cada ciclo elige la ciudad no visitada con menor
+// distancia y relaja sus aristas. Al final se reconstruye la ruta
+// de forma recursiva y se muestra la distancia total en kilometros.
+// ==================================================================
+using System;
 
 class Grafo
 {

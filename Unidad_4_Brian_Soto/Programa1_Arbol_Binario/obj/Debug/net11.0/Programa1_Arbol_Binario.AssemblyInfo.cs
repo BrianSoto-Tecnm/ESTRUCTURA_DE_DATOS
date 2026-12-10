@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Programa1_Arbol_Binario")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5ca355e5f80d292c11b968a96775eac40a0739a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ec622639d738be22a1a7702a889d94fb002877d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Programa1_Arbol_Binario")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Programa1_Arbol_Binario")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
