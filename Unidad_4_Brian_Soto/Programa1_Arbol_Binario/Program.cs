@@ -1,5 +1,5 @@
 ﻿// ==================================================================
-// PROGRAMA 1. ARBOL BINARIO DE BUSQUEDA
+// PROYECTO 1. ARBOL BINARIO DE BUSQUEDA
 // Arbol binario de busqueda con las clases Nodo y ArbolBinario.
 // Funciones con menu: insertar un dato (los menores van a la
 // izquierda y los mayores a la derecha, sin duplicados), buscar un

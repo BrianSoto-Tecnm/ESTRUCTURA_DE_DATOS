@@ -1,5 +1,5 @@
 ﻿// ==================================================================
-// PROGRAMA 2. GRAFO PONDERADO Y ALGORITMO DIJKSTRA
+// PROYECTO 2. GRAFO PONDERADO Y ALGORITMO DIJKSTRA
 // Grafo no dirigido ponderado de 5 ciudades (Durango, Gomez
 // Palacio, Lerdo, Torreon y Zacatecas) representado con una matriz
 // de adyacencia donde -1 indica que no hay arista directa.
